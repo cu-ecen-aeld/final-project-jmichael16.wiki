@@ -1,45 +1,49 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+## Motivation
+TBD: Project motivation!
 
+## Project Goals
+TBD: Project goals!
+
+## Hardware Block Diagram
+TBD: Block diagram!
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The target build system will be Yocto. 
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department. 
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+This project will rely on the [Yocto Project](https://www.yoctoproject.org/) for building the Linux kernel and software image for the Raspberry Pi. Several Yocto components will be required (dunfell branch):
+- [Poky](https://git.yoctoproject.org/poky/?h=dunfell) 
+- [Raspberry Pi BSP layer](https://git.yoctoproject.org/meta-raspberrypi/log/?h=dunfell)
+- [OpenEmbedded layer](https://git.openembedded.org/meta-openembedded?h=dunfell)
+
+Optionally: 
+- [Security tooling layer](https://git.yoctoproject.org/meta-security/?h=dunfell)
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
 
+The Yocto build from assignment 6 and associated build scripts will be used where applicable. 
+
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
+The new content associated with the project includes:
+- Yocto build for the Raspberry Pi 4.
+- UART setup and configuration.
+- Bluetooth setup and configuration as a BLE server.
+- Management of BLE connection via D-Bus.
+
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+I plan to leverage the applicable portions of this [Raspberry Pi Setup guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from a previous semester as a reference. Specifically, I will need to complete the steps associated with building the Yocto image and WiFi and SSH configuration. 
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+The source code will be hosted at two repositories:
+- [Yocto Repository](https://github.com/cu-ecen-aeld/final-project-jmichael16)
+- [Application Repo TBD](TBD)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+See the [Project Schedule Page](Project-Schedule).
