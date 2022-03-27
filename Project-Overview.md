@@ -46,7 +46,7 @@ I plan to leverage the applicable portions of this [Raspberry Pi Setup guide](ht
 # Source Code Organization
 The source code will be hosted at two repositories:
 - [Yocto Repository](https://github.com/cu-ecen-aeld/final-project-jmichael16)
-- [Application Repo TBD](TBD)
+- [MQTT-ify Application Repo](https://github.com/jmichael16/MQTT-ify.git)
 
 # Schedule Page
 See the [Project Schedule Page](Project-Schedule).
