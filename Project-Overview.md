@@ -1,6 +1,6 @@
 # Overview
 ## Motivation
-TBD: Project motivation!
+As the world transitions to a future where every new product is connected to the internet, there are many legacy devices that remain in the dark. The IoT transition has given rise to massive new markets with serious growth potential. Combining all of these connected devices with the monitoring, predictive analytics, and __, it is no wonder that the IoT market is estimated to reach [1,842 Billion by 2028][1]. 
 
 ## Project Goals
 TBD: Project goals!
@@ -50,3 +50,6 @@ The source code will be hosted at two repositories:
 
 # Schedule Page
 See the [Project Schedule Page](Project-Schedule).
+
+# References
+[1]: https://www.globenewswire.com/news-release/2022/01/13/2366783/0/en/Global-Internet-of-Things-IoT-Market-Size-To-Hit-USD-1-842-Billion-by-2028-at-a-24-5-CAGR-Growth-with-COVID-19-Analysis-Facts-Factors.html
