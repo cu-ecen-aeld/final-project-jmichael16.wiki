@@ -6,7 +6,8 @@ TBD: Project motivation!
 TBD: Project goals!
 
 ## Hardware Block Diagram
-TBD: Block diagram!
+The hardware block diagram is shown below:
+[[/images/hardware_block_diagram.png|Hardware Block Diagram]]
 
 # Target Build System
 The target build system is Yocto. 
