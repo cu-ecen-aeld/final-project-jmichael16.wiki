@@ -4,7 +4,7 @@ The transition to the Internet of Things (IoT) has given rise to massive new mar
 
 ## Project Goals
 The goals for this project are listed below:
-- Build a Yocto image for the Raspberry Pi 4B
+- Build a custom Yocto image for the Raspberry Pi 4B
 - Write an application for the MQTT Client which acquires logs from UART and publishes them as MQTT messages
 - View the MQTT messages on an MQTT Client subscriber
 
