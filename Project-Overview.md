@@ -28,7 +28,7 @@ Optionally:
 - [Security tooling layer](https://git.yoctoproject.org/meta-security/?h=dunfell)
 
 MQTT library:
-- [Mosquitto](https://github.com/eclipse/mosquitto)
+- [Mosquitto](https://github.com/eclipse/mosquitto) is included in OpenEmbedded
 
 # Previously Discussed Content
 The Yocto build from assignment 6 and associated build scripts will be used where applicable. I do not forsee the use of the aesdsocket or aesdchar components, but will update this wiki if these become necessary for the application. 
