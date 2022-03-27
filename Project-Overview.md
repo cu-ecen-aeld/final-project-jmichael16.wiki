@@ -34,12 +34,10 @@ MQTT library:
 The Yocto build from assignment 6 and associated build scripts will be used where applicable. I do not forsee the use of the aesdsocket or aesdchar components, but will update this wiki if these become necessary for the application. 
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
-
 The new content associated with the project includes:
-- Yocto build for the Raspberry Pi 4.
-- UART setup and configuration.
-- MQTT servers and brokers
+- Yocto build for the Raspberry Pi 4
+- UART setup and configuration
+- MQTT Clients and Brokers
 
 # Shared Material
 I plan to leverage the applicable portions of this [Raspberry Pi Setup guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from a previous semester as a reference. Specifically, I will need to complete the steps associated with building the Yocto image and WiFi and SSH configuration. 
