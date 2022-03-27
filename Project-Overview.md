@@ -23,6 +23,9 @@ This project will rely on the [Yocto Project](https://www.yoctoproject.org/) for
 Optionally: 
 - [Security tooling layer](https://git.yoctoproject.org/meta-security/?h=dunfell)
 
+For the MQTT protocol:
+- [Mosquitto](https://github.com/eclipse/mosquitto)
+
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
 
@@ -34,8 +37,7 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 The new content associated with the project includes:
 - Yocto build for the Raspberry Pi 4.
 - UART setup and configuration.
-- Bluetooth setup and configuration as a BLE server.
-- Management of BLE connection via D-Bus.
+- MQTT servers and brokers
 
 # Shared Material
 I plan to leverage the applicable portions of this [Raspberry Pi Setup guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from a previous semester as a reference. Specifically, I will need to complete the steps associated with building the Yocto image and WiFi and SSH configuration. 
