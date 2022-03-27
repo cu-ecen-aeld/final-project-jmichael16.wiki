@@ -1,9 +1,9 @@
 # Overview
 ## Motivation
-As the world transitions to a future where every new product is connected to the internet, there are many legacy devices that remain in the dark. The IoT transition has given rise to massive new markets with serious growth potential. Combining all of these connected devices with the monitoring, predictive analytics, and __, it is no wonder that the IoT market is estimated to reach [1,842 Billion by 2028][1]. 
+The transition to the Internet of Things (IoT) has given rise to massive new markets with serious growth potential for industrial, Heathcare, and consumer products alike. Combining the data from all of these connected devices with the predictive analytics and massive compute capability of the cloud leaves no surprise that the global IoT market is estimated to reach [1,842 Billion by 2028][1]. As the world transitions to a future where every new product is connected to the internet, there are many legacy devices that remain in the dark. These devices often use a serial communication protocol such as UART to print log messages so that a technician could determine failure or acquire those logs in the field. The purpose of this project is to create a device which can transmit/receive UART messages and then pass them on to an MQTT broker, effectively "IoT-ifying" the legacy hardware. 
 
 ## Project Goals
-TBD: Project goals!
+
 
 ## Hardware Block Diagram
 The hardware block diagram is shown below:
