@@ -16,7 +16,7 @@ The hardware block diagram is shown below:
 The target build system is Yocto. 
 
 # Hardware Platform
-The hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department, I owned it previously. 
+The main hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department, I owned it previously. I will also be using an Arduino (or maybe some other microcontroller) with rudimentary firmware to act as the "legacy device" while testing my application. 
 
 # Open Source Projects Used
 This project will rely on the [Yocto Project](https://www.yoctoproject.org/) for building the Linux kernel and software image for the Raspberry Pi. Several Yocto components will be required (dunfell branch):
