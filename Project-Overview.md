@@ -9,7 +9,7 @@ TBD: Project goals!
 TBD: Block diagram!
 
 # Target Build System
-The target build system will be Yocto. 
+The target build system is Yocto. 
 
 # Hardware Platform
 The hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department. 
