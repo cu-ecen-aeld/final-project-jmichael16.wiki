@@ -2,10 +2,11 @@
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark: | Jake  | [Setup and Configure Yocto build for RPi 4](https://github.com/cu-ecen-aeld/final-project-jmichael16/issues/1#issue-1182692285) |
-| Sprint 2     | :heavy_plus_sign: | Jake | [Basic UART functionality](https://github.com/jmichael16/MQTT-ify/issues/1) |
-| Sprint 2     | :heavy_plus_sign: | Jake | [Identification of MQTT libraries to use](https://github.com/jmichael16/MQTT-ify/issues/2)  |
-| Sprint 2     | :red_circle: | Jake | [Software architecture](https://github.com/jmichael16/MQTT-ify/issues/3)  |
-| Sprint 3     | :x: | Jake | TBD |
+| Sprint 2     | :heavy_check_mark: | Jake | [Basic UART functionality](https://github.com/jmichael16/MQTT-ify/issues/1) |
+| Sprint 2     | :heavy_check_mark: | Jake | [Identification of MQTT libraries to use](https://github.com/jmichael16/MQTT-ify/issues/2)  |
+| Sprint 2     | :heavy_check_mark: | Jake | [Software architecture](https://github.com/jmichael16/MQTT-ify/issues/3)  |
+| Sprint 3     | :heavy_plus_sign: | Jake | [Software integration on target]() |
+| Sprint 3     | :x: | Jake | [Software testing and debugging]() |
 
 ## Legend
 
