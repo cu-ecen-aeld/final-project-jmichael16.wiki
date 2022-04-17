@@ -17,7 +17,7 @@ The hardware block diagram is shown below:
 The target build system is Yocto. 
 
 # Hardware Platform
-The main hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department, I owned it previously. I will also be using an Arduino (or maybe some other microcontroller) with rudimentary firmware to act as the "legacy device" while testing my application. I have still yet to determine what I will use for the Client Subscriber. This will either be a mobile phone or an x86 PC running Archlinux. 
+The main hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department, I owned it previously. I will also be using a Raspberry Pi Pico with rudimentary firmware to act as the "legacy device" while testing my application. [HiveMQ](https://www.hivemq.com/mqtt-cloud-broker/) will act as the MQTT Broker which runs on Azure cloud. This allows a secondary client (x86 laptop/desktop) to  also publish and subscribe to the topics that the Raspberry Pi exposes. A simple GUI client application written in Python 3 exposes this functionality. 
 
 # Open Source Projects Used
 This project will rely on the [Yocto Project](https://www.yoctoproject.org/) for building the Linux kernel and software image for the Raspberry Pi. Several Yocto components will be required (dunfell branch):
