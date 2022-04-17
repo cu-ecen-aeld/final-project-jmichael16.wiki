@@ -5,9 +5,12 @@
 | Sprint 2     | :heavy_check_mark: | Jake | [Basic UART functionality](https://github.com/jmichael16/MQTT-ify/issues/1) |
 | Sprint 2     | :heavy_check_mark: | Jake | [Identification of MQTT libraries to use](https://github.com/jmichael16/MQTT-ify/issues/2)  |
 | Sprint 2     | :heavy_check_mark: | Jake | [Software architecture](https://github.com/jmichael16/MQTT-ify/issues/3)  |
-| Sprint 3     | :heavy_plus_sign: | Jake | [Prototype mqttify program RX pipeline implementation](https://github.com/jmichael16/MQTT-ify/issues/4) |
-| Sprint 3     | :heavy_plus_sign: | Jake | [Prototype mqttify program TX pipeline implementation](https://github.com/jmichael16/MQTT-ify/issues/5) |
-| Sprint 3     | :x: | Jake | [mqttify test / debug on target](https://github.com/jmichael16/MQTT-ify/issues/6) |
+| Sprint 3     | :heavy_check_mark: | Jake | [Prototype mqttify program RX pipeline implementation](https://github.com/jmichael16/MQTT-ify/issues/4) |
+| Sprint 3     | :heavy_check_mark: | Jake | [Prototype mqttify program TX pipeline implementation](https://github.com/jmichael16/MQTT-ify/issues/5) |
+| Sprint 3     | :heavy_check_mark: | Jake | [mqttify test / debug on target](https://github.com/jmichael16/MQTT-ify/issues/6) |
+| Sprint 4     | :heavy_plus_sign: | Jake | [NAN]() |
+| Sprint 4     | :heavy_plus_sign: | Jake | [NAN]() |
+
 
 ## Legend
 
