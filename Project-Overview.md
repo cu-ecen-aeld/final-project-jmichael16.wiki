@@ -5,9 +5,9 @@ The transition to the Internet of Things (IoT) has given rise to massive new mar
 ## Project Goals
 The goals for this project are listed below:
 - Build a custom Yocto image for the Raspberry Pi 4B
-- Write an application for the MQTT Client which acquires serial logs/prints from UART and publishes them as MQTT messages
-- View the MQTT messages on an MQTT Client subscriber
-- Configure and run an MQTT broker for message passing
+- Write an application for the Raspberry Pi 4B as an MQTT Client which acquires serial logs/prints from UART and publishes them as MQTT messages
+- View the MQTT messages on an MQTT Client subscriber 
+- Configure and run an MQTT broker for message passing (using [HiveMQ](https://www.hivemq.com/mqtt-cloud-broker/) as a cloud broker)
 
 ## Hardware Block Diagram
 The hardware block diagram is shown below:
@@ -29,7 +29,7 @@ Optionally:
 - [Security tooling layer](https://git.yoctoproject.org/meta-security/?h=dunfell)
 
 MQTT library:
-- [Mosquitto](https://github.com/eclipse/mosquitto) is included in OpenEmbedded
+- [Paho](https://www.eclipse.org/paho/) is included in OpenEmbedded
 
 # Previously Discussed Content
 The Yocto build from assignment 6 and associated build scripts will be used where applicable. I do not forsee the use of the aesdsocket or aesdchar components, but will update this wiki if these become necessary for the application. 
