@@ -2,7 +2,7 @@
 This page provide's an overview of Jake's contribution to the AESD Final Project MQTTify
 
 # Video Outline
-See <TODO: insert link to video>
+See the demonstration on Youtube here: https://www.youtube.com/watch?v=UqJnXZpL5-g
 
 The video demonstrates:
 * System overview and hardware block diagram
