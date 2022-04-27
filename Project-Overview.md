@@ -8,16 +8,17 @@ The goals for this project are listed below:
 - Write an application for the Raspberry Pi 4B as an MQTT Client which acquires serial logs/prints from UART and publishes them as MQTT messages
 - View the MQTT messages on an MQTT Client subscriber 
 - Configure and run an MQTT broker for message passing (using [HiveMQ](https://www.hivemq.com/mqtt-cloud-broker/) as a cloud broker)
+- Design and implement a GUI which acts as a MQTT Client and provides a method to publish and subscribe to topics 
 
 ## Hardware Block Diagram
 The hardware block diagram is shown below:
 [[/images/hardware_block_diagram.png|Hardware Block Diagram]]
 
 # Target Build System
-The target build system is Yocto. 
+The target build system is Yocto. You can see the yocto build files [here](https://github.com/cu-ecen-aeld/final-project-jmichael16).
 
 # Hardware Platform
-The main hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department, I owned it previously. I will also be using a Raspberry Pi Pico with rudimentary firmware to act as the "legacy device" while testing my application. [HiveMQ](https://www.hivemq.com/mqtt-cloud-broker/) will act as the MQTT Broker which runs on Azure cloud. This allows a secondary client (x86 laptop/desktop) to  also publish and subscribe to the topics that the Raspberry Pi exposes. A simple GUI client application written in Python 3 exposes this functionality. 
+The main hardware platform is the Raspberry Pi 4 Model B. This will not be borrowed from the department, I owned it previously. I will also be using a Raspberry Pi Pico with rudimentary firmware to act as the "legacy device" while testing my application. [HiveMQ](https://www.hivemq.com/mqtt-cloud-broker/) will act as the MQTT Broker which runs on Azure cloud. This allows a secondary client (x86 laptop/desktop) to also publish and subscribe to the topics that the Raspberry Pi exposes. A simple GUI client application written in Python 3 with Tkinter exposes this functionality. 
 
 # Open Source Projects Used
 This project will rely on the [Yocto Project](https://www.yoctoproject.org/) for building the Linux kernel and software image for the Raspberry Pi. Several Yocto components will be required (dunfell branch):
@@ -37,8 +38,10 @@ The Yocto build from assignment 6 and associated build scripts will be used wher
 # New Content
 The new content associated with the project includes:
 - Yocto build for the Raspberry Pi 4
-- UART setup and configuration
-- MQTT Clients and Brokers
+- UART setup and configuration in device tree and application code in C
+- MQTT clients using the Paho MQTT libraries (C, Python)
+- MQTT cloud brokers ([HiveMQ](https://www.hivemq.com/))
+- Building a GUI with Python and Tkinter
 
 # Shared Material
 I plan to leverage the applicable portions of this [Raspberry Pi Setup guide](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) from a previous semester as a reference. Specifically, I will need to complete the steps associated with building the Yocto image and WiFi and SSH configuration. 
